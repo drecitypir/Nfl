@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="PryceVision">
+
+    <!-- ===== CHANNEL DEFINITIONS ===== -->
+    <channel id="NFL1.cy">
+        <display-name>NFL PASS 1</display-name>
+    </channel>
+    <channel id="NFL2.cy">
+        <display-name>NFL PASS 2</display-name>
+    </channel>
+    <channel id="NFL3.cy">
+        <display-name>NFL PASS 3</display-name>
+    </channel>
+    <channel id="NFL4.cy">
+        <display-name>NFL PASS 4</display-name>
+    </channel>
+    <channel id="NFL5.cy">
+        <display-name>NFL PASS 5</display-name>
+    </channel>
+    <channel id="NFL6.cy">
+        <display-name>NFL PASS 6</display-name>
+    </channel>
+    <channel id="NFL7.cy">
+        <display-name>NFL PASS 7</display-name>
+    </channel>
+    <channel id="NFL8.cy">
+        <display-name>NFL PASS 8</display-name>
+    </channel>
+
+    <!-- ===== PROGRAMME LISTINGS ===== -->
+
+    <!-- 9:30 AM – 12:30 PM (NFL1.cy) -->
+    <programme start="20251115093000 -0500" stop="20251115123000 -0500" channel="NFL1.cy">
+        <title>Washington Commanders vs Miami Dolphins</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <!-- 1:00 PM Games -->
+    <programme start="20251115130000 -0500" stop="20251115160000 -0500" channel="NFL2.cy">
+        <title>Green Bay Packers vs New York Giants</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115130000 -0500" stop="20251115160000 -0500" channel="NFL3.cy">
+        <title>Houston Texans vs Tennessee Titans</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115130000 -0500" stop="20251115160000 -0500" channel="NFL4.cy">
+        <title>Carolina Panthers vs Atlanta Falcons</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115130000 -0500" stop="20251115160000 -0500" channel="NFL5.cy">
+        <title>Chicago Bears vs Minnesota Vikings</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115130000 -0500" stop="20251115160000 -0500" channel="NFL6.cy">
+        <title>Los Angeles Chargers vs Jacksonville Jaguars</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115130000 -0500" stop="20251115160000 -0500" channel="NFL7.cy">
+        <title>Tampa Bay Buccaneers vs Buffalo Bills</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115130000 -0500" stop="20251115160000 -0500" channel="NFL8.cy">
+        <title>Cincinnati Bengals vs Pittsburgh Steelers</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <!-- 4:05 PM Games (rotation restarts) -->
+    <programme start="20251115160500 -0500" stop="20251115190500 -0500" channel="NFL1.cy">
+        <title>San Francisco 49ers vs Arizona Cardinals</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115160500 -0500" stop="20251115190500 -0500" channel="NFL2.cy">
+        <title>Seattle Seahawks vs Los Angeles Rams</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <!-- 4:25 PM Games -->
+    <programme start="20251115162500 -0500" stop="20251115192500 -0500" channel="NFL3.cy">
+        <title>Kansas City Chiefs vs Denver Broncos</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <programme start="20251115162500 -0500" stop="20251115192500 -0500" channel="NFL4.cy">
+        <title>Baltimore Ravens vs Cleveland Browns</title>
+        <desc>Live NFL game coverage.</desc>
+    </programme>
+
+    <!-- Sunday Night Football -->
+    <programme start="20251115202000 -0500" stop="20251115232000 -0500" channel="NFL5.cy">
+        <title>Detroit Lions vs Philadelphia Eagles</title>
+        <desc>Live NFL Sunday Night Football coverage.</desc>
+    </programme>
+
+</tv>
